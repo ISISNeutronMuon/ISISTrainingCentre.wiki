@@ -2,3 +2,4 @@
 - NET Web Forms
 - Entity Framework
 - SOAP Web Services
+- Telerik
