@@ -1,6 +1,6 @@
 Welcome to the ISIS Training Centre!
 
-In this wiki, you will find all the information required to get up to speed with the things you need to know for your day-to-day tasks as well as other more advanced concepts you will find 
+In this wiki, you will find all the information required to get up to speed with the things you need to know for your day-to-day tasks as well as other more advanced concepts you will find useful or which will make your life easier.
 
 ## Topics Covered
 ### General Topics
