@@ -15,13 +15,20 @@ In this wiki, you will find all the information required to get up to speed with
 - [Test Driven Development](https://github.com/ISISNeutronMuon/ISISTrainingCentre/wiki/Test-Driven-Development)
 
 ### Specific Topics
-- Specific Langauges: C/C++, C#, Java, Oracle SQL, Python, JavaScript, HTML, CSS
+- Specific Langauges: 
+  - C/C++
+  - C#
+  - Java
+  - Oracle SQL
+  - Python
+  - HTML, CSS and JavaScript
 - Advanced Lanaguage Features: C/C++ (Visitors), C# (.NET Web Forms, ASP.NET, Entity Framework, SOAP Web Services), Java (SOAP Web Services, Spring Web Library), JavaScript(JQuery, React, Typescript, Node JS), Python (Decorators, List splicing), HTML & CSS (BootStrap, BEM), SharePoint, Telerik, Multithreaded programming (?), Axon, GitHub REST, GitHub GraphQL APIs, Apache HTTPD
 - Running your CI
 - Containerisation: Docker
 - Qt / PyQt and the Qt Designer/UI files
 - Agile Workflows: Behaviour Driven Development (?) Domain Driven Design (?)
 - Linux shell/WSL/Powershell (Command Lines)
+
 ## Delivery Schedule
 ### First Year
 - September
