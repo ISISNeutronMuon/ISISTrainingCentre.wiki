@@ -4,11 +4,7 @@ In this wiki, you will find all the information required to get up to speed with
 
 ## Topics Covered
 ### General Topics
-- GIT & SSH Basics
-  - Branches
-  - Rebasing
-  - Stashing
-  - Cherry Picking
+- [GIT & SSH Basics](https://github.com/ISISNeutronMuon/ISISTrainingCentre/wiki/Git-and-SSH-Basics)
 - Design and Code Reviews
 - Generic Agile Principles
 - Requirements Gathering
